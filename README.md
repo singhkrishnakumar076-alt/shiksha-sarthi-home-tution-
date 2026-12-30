@@ -1,6 +1,6 @@
 # Shiksha Sarthi Home Tuition
 
-React, Firebase Authentication, Cloud Firestore and Firebase Hosting. No default accounts or sample records. Students register with their own email addresses. The owner role is assigned in the Firebase Console. Passwords are handled by Firebase Authentication and never written to Firestore.
+React Firebase Authentication, Cloud Firestore and Firebase Hosting. No default accounts or sample records. Students register with their own email addresses. The owner role is assigned in the Firebase Console. Passwords are handled by Firebase Authentication and never written to Firestore.
 
 ## Connect your project
 
