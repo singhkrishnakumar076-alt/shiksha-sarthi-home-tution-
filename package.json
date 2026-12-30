@@ -1,0 +1,20 @@
+{
+  "name": "shiksha-saarthi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "start": "vite"
+  },
+  "dependencies": {
+    "@fontsource-variable/baloo-2": "^5.2.5",
+    "@fontsource-variable/nunito-sans": "^5.2.5",
+    "firebase": "13.5.1",
+    "jspdf": "4.2.1",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vite": "6.4.6"
+  }
+}
